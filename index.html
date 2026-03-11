@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Squish Couture</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2A1F1A;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Georgia', serif;
+  }
+
+  .hero {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 24px;
+  }
+
+  .hero img {
+    width: 100%;
+    display: block;
+  }
+
+  .below {
+    text-align: center;
+    padding: 48px 24px 64px;
+  }
+
+  .coming {
+    font-family: Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    color: #C9A96E;
+    margin-bottom: 32px;
+    opacity: 0.85;
+  }
+
+  .form {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  input {
+    flex: 1;
+    padding: 14px 18px;
+    background: transparent;
+    border: 1px solid rgba(210,190,170,0.25);
+    border-right: none;
+    color: #F0E8DF;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    outline: none;
+  }
+  input::placeholder { color: rgba(210,190,170,0.4); }
+
+  button {
+    padding: 14px 22px;
+    background: #C9A96E;
+    border: 1px solid #C9A96E;
+    color: #2A1F1A;
+    font-family: Georgia, serif;
+    font-size: 9px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  button:hover { background: transparent; color: #C9A96E; }
+
+  footer {
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    color: rgba(210,190,170,0.2);
+    text-transform: uppercase;
+    text-align: center;
+    padding-bottom: 32px;
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <img src="https://i.imgur.com/DyJDgrn.jpeg" alt="Squish Couture">
+  </div>
+  <div class="below">
+    <p class="coming">Coming Holiday 2027</p>
+    <form class="form" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email">
+      <button>Notify Me</button>
+    </form>
+  </div>
+  <footer>A Mushykinz LLC Brand</footer>
+</body>
+</html>
